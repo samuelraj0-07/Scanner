@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HP Deskjet 1050 All-in-One Printer series - J410 (0x03F0 : 0x8911) -->
+    <usb-device vendor-id="1008" product-id="35089" />
+    <!-- HP Deskjet 1050A / 1055 / 1510 / 2050 / 2510 / 3050 LEDM J410-family USB devices -->
+    <usb-device vendor-id="1008" class="255" subclass="204" />
+    <!-- Any HP (0x03F0) USB printer/scanner exposing Printer class (0x07) -->
+    <usb-device vendor-id="1008" class="7" />
+    <!-- General USB Printer class (0x07) or vendor LEDM scanner interfaces -->
+    <usb-device class="7" subclass="1" protocol="4" />
+</resources>

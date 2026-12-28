@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">DeskScan USB</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_library">Scans</string>
+    <string name="nav_device">Device</string>
+
+    <string name="target_printer_label">HP Deskjet 1050 (J410)</string>
+    <string name="status_disconnected">No USB Scanner Connected</string>
+    <string name="status_permission_needed">USB Permission Required</string>
+    <string name="status_connecting">Opening USB Channel…</string>
+    <string name="status_ready">Scanner Ready</string>
+    <string name="status_scanning">Scanning Flatbed…</string>
+    <string name="status_error">Connection Issue</string>
+
+    <string name="action_check_usb">Check USB Devices</string>
+    <string name="action_grant_permission">Grant USB Access</string>
+    <string name="action_start_scan">Start USB Scan</string>
+    <string name="action_cancel_scan">Cancel Scan</string>
+    <string name="action_import_page">Import Image</string>
+    <string name="action_save_device">Save to Device</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_add_page">Add Page</string>
+    <string name="action_enhance">Enhance</string>
+    <string name="action_export_pdf">Export PDF</string>
+    <string name="action_export_jpeg">Export JPEG</string>
+
+    <string name="empty_library_title">No scanned documents yet</string>
+    <string name="empty_library_subtitle">Plug in your HP Deskjet 1050 over USB OTG to scan from the flatbed, or import a page photo to build a PDF.</string>
+    <string name="usb_hero_content_desc">Flatbed printer-scanner connected via USB cable</string>
+    <string name="empty_library_content_desc">Stack of crisp scanned paper sheets</string>
+</resources>

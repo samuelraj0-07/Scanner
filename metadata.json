@@ -1,0 +1,6 @@
+{
+  "name": "DeskScan USB",
+  "description": "Direct USB OTG flatbed document scanner for HP Deskjet 1050 (J410) and compatible HP LEDM USB printers, with multi-page PDF export, cropping, image enhancement, and live USB diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
